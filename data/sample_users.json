@@ -1,0 +1,62 @@
+[
+  {
+    "user_id": "USR001",
+    "username": "admin",
+    "email": "admin@company.com",
+    "status": "active",
+    "privilege_level": "admin",
+    "mfa_enabled": true,
+    "last_login": "2025-02-01",
+    "created_date": "2020-01-15",
+    "groups": ["administrators", "it-security"],
+    "permissions": ["full_access"]
+  },
+  {
+    "user_id": "USR002",
+    "username": "john.doe",
+    "email": "john.doe@company.com",
+    "status": "active",
+    "privilege_level": "standard",
+    "mfa_enabled": false,
+    "last_login": "2025-01-15",
+    "created_date": "2022-03-10",
+    "groups": ["users", "engineering"],
+    "permissions": ["read", "write"]
+  },
+  {
+    "user_id": "USR003",
+    "username": "jane.smith",
+    "email": "jane.smith@company.com",
+    "status": "active",
+    "privilege_level": "elevated",
+    "mfa_enabled": false,
+    "last_login": "2024-10-01",
+    "created_date": "2021-06-20",
+    "groups": ["users", "finance"],
+    "permissions": ["read", "write", "approve"]
+  },
+  {
+    "user_id": "USR004",
+    "username": "service_account",
+    "email": "svc@company.com",
+    "status": "active",
+    "privilege_level": "admin",
+    "mfa_enabled": false,
+    "last_login": null,
+    "created_date": "2023-01-01",
+    "groups": ["service-accounts"],
+    "permissions": ["api_access"]
+  },
+  {
+    "user_id": "USR005",
+    "username": "former.employee",
+    "email": "former@company.com",
+    "status": "disabled",
+    "privilege_level": "standard",
+    "mfa_enabled": false,
+    "last_login": "2024-06-15",
+    "created_date": "2019-08-12",
+    "groups": ["users"],
+    "permissions": []
+  }
+]

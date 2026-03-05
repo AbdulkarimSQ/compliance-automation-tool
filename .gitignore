@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+
+# Distribution
+dist/
+build/
+*.egg-info/
+
+# Reports (generated)
+*.json
+*.csv
+*.html
+!data/*.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

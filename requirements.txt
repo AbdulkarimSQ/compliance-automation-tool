@@ -1,0 +1,5 @@
+colorama==0.4.6
+
+# Testing
+pytest>=8.0.0
+pytest-cov>=4.1.0
